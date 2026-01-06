@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Raffle 🎄</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎄 Christmas Raffle</h1>
+
+  <div class="input-section">
+    <input type="text" id="nameInput" placeholder="Enter employee/friend name">
+    <button class="add-btn" onclick="addName()">Add Name</button>
+  </div>
+
+  <label class="lucky-label">
+    <input type="checkbox" id="luckyMode">
+    Lucky Mode ON (fun mode 😆)
+  </label>
+
+  <p id="count">Total Entries: 0</p>
+
+  <button class="pick-btn" onclick="pickWinner()">🎁 Pick Winner</button>
+
+  <h2 id="winner" class="winner-text"></h2>
+
+  <div class="list-card">
+    <ul id="nameList"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
